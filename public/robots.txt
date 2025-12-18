@@ -1,0 +1,6 @@
+# robots.txt para ADead Web
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://tu-dominio.com/sitemap.xml

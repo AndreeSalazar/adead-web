@@ -1,0 +1,168 @@
+═══════════════════════════════════════════════════════════════
+  🚀 INSTRUCCIONES DE DEPLOY - ADead Web
+  Sitio 100% listo para producción
+═══════════════════════════════════════════════════════════════
+
+✅ BUILD EXITOSO - Tu sitio compiló sin errores
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  OPCIÓN 1: DEPLOY EN VERCEL (RECOMENDADO) ⭐
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASO 1: Sube tu código a GitHub
+────────────────────────────────
+
+Abre PowerShell en la carpeta del proyecto y ejecuta:
+
+  git init
+  git add .
+  git commit -m "🎨 ADead Web - Versión mejorada lista para deploy"
+  git branch -M main
+
+Luego crea un repositorio en GitHub:
+  👉 https://github.com/new
+
+Nombre sugerido: adead-web
+
+Después conecta y sube:
+
+  git remote add origin https://github.com/TU_USUARIO/adead-web.git
+  git push -u origin main
+
+
+PASO 2: Deploy en Vercel
+─────────────────────────
+
+1. Ve a: https://vercel.com
+2. Haz login con tu cuenta de GitHub
+3. Click en "Add New Project"
+4. Selecciona tu repositorio "adead-web"
+5. Vercel detectará Next.js automáticamente
+6. Click en "Deploy" (NO cambies nada)
+7. Espera 2-3 minutos...
+8. ✅ ¡LISTO! Tu sitio estará en:
+   
+   https://adead-web.vercel.app
+   
+   (o el nombre que Vercel le asigne)
+
+
+PASO 3: Comparte tu sitio
+──────────────────────────
+
+Tu sitio ya tiene botones de compartir integrados:
+
+📋 En /cpu y /gpu encontrarás:
+   - Botón "Copiar enlace" (copia URL al portapapeles)
+   - Botón "Enviar por email" (abre cliente de email)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  OPCIÓN 2: DEPLOY CON VERCEL CLI (ALTERNATIVA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si prefieres usar la terminal:
+
+  npm i -g vercel
+  vercel login
+  vercel
+
+Para deploy a producción:
+
+  vercel --prod
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  OPCIÓN 3: GITHUB PAGES (ALTERNATIVA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ver instrucciones completas en: DEPLOY.md
+
+
+═══════════════════════════════════════════════════════════════
+  📋 MEJORAS IMPLEMENTADAS
+═══════════════════════════════════════════════════════════════
+
+✅ Hero section con gradientes animados
+✅ Botones CTA premium con efectos hover
+✅ Páginas CPU/GPU con diseño profesional
+✅ Componente BrandIntro rediseñado
+✅ Botones compartir (copiar + email)
+✅ Responsive design completo
+✅ SEO optimizado
+✅ Configuración Vercel lista
+✅ Documentación completa
+
+
+═══════════════════════════════════════════════════════════════
+  📁 ARCHIVOS IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+📄 README.md                  - Documentación principal
+📄 DEPLOY.md                  - Guía completa de deploy
+📄 QUICK_START.md             - Inicio rápido
+📄 MEJORAS_IMPLEMENTADAS.md   - Resumen detallado
+📄 CHANGELOG.md               - Historial de cambios
+📄 vercel.json                - Configuración Vercel
+📄 next.config.ts             - Config Next.js optimizada
+
+
+═══════════════════════════════════════════════════════════════
+  🔗 URLS DE TU SITIO (después del deploy)
+═══════════════════════════════════════════════════════════════
+
+🏠 Home:     https://tu-proyecto.vercel.app
+💻 CPU:      https://tu-proyecto.vercel.app/cpu
+🎮 GPU:      https://tu-proyecto.vercel.app/gpu
+
+
+═══════════════════════════════════════════════════════════════
+  ⚡ COMANDOS ÚTILES
+═══════════════════════════════════════════════════════════════
+
+Desarrollo local:
+  npm run dev          # Inicia servidor en http://localhost:3000
+
+Build de producción:
+  npm run build        # Compila el proyecto
+  npm start            # Inicia servidor de producción
+
+Linter:
+  npm run lint         # Revisa código
+
+
+═══════════════════════════════════════════════════════════════
+  🆘 SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════
+
+Error "Module not found":
+  rm -rf node_modules package-lock.json
+  npm install
+
+Error en build:
+  npm run build
+  (Revisa los errores en consola)
+
+Vercel no detecta Next.js:
+  - Verifica que package.json tenga "next": "16.0.10"
+  - Verifica que exista next.config.ts
+
+
+═══════════════════════════════════════════════════════════════
+  📞 SOPORTE Y RECURSOS
+═══════════════════════════════════════════════════════════════
+
+📚 Vercel Docs:     https://vercel.com/docs
+📚 Next.js Docs:    https://nextjs.org/docs
+📚 Repo ADead:      https://github.com/AndreeSalazar/ASM-en-ADEAD-NASM
+
+
+═══════════════════════════════════════════════════════════════
+
+  ✨ Tu sitio está LISTO para deploy
+  
+  Desarrollado por Salazar-Interactive
+  Eddi Andreé Salazar Matos
+
+═══════════════════════════════════════════════════════════════
